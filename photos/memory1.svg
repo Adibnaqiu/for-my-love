@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="#ffe4ec" />
+  <circle cx="150" cy="120" r="45" fill="#ffb3c6" />
+  <text x="150" y="135" font-size="44" text-anchor="middle">📸</text>
+  <text x="150" y="205" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#d6336c" text-anchor="middle">Photo 1</text>
+  <text x="150" y="232" font-family="Arial, sans-serif" font-size="13" fill="#777777" text-anchor="middle">Drop your favorite pic here!</text>
+</svg>

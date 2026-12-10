@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>my love🫶🏼</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- STAGE 1: THE SEALED ENVELOPE -->
+    <div id="envelope-screen" class="envelope-screen">
+      <p class="envelope-label">me create something for you my love 💌</p>
+
+      <div id="envelope" class="envelope">
+        <div class="envelope-back"></div>
+        <div class="letter-peek">
+          <p>For my love 🫶🏼</p>
+        </div>
+        <div class="envelope-front"></div>
+        <div class="envelope-flap"></div>
+        <button id="open-btn" class="wax-seal" aria-label="Open envelope">❤️</button>
+      </div>
+
+      <p class="tap-hint">Tap the heart seal to open</p>
+    </div>
+
+    <!-- STAGE 2: THE SCRAPBOOK (hidden until the envelope opens) -->
+    <main id="scrapbook" class="scrapbook hidden">
+      <button id="close-btn" class="close-btn">💌 Close envelope</button>
+
+      <!-- Section 1: Lined stationery letter -->
+      <section class="letter-paper">
+        <span class="tape tape-top"></span>
+        <h1>hallu hallu my love🫶🏼🫶🏼, saya cuba buat coding ni untuk awak</h1>
+        <p>hopefully jadi hehehe</p>
+        <p>nanti akan ada baaaanyak lagi saya nak buat untuk awak</p>
+        <p>i just want to tell you that i love you soo soo soo much🫶🏼</p>
+      </section>
+
+      <!-- Section 2: Taped scrapbook photos -->
+      <section class="scrapbook-photos">
+        <div class="photo-frame tilt-left">
+          <span class="washi-tape"></span>
+          <img src="photos/memory1.jpg" alt="Our first favorite memory" />
+          <p class="caption">look at how pretty and cute you are🤭</p>
+        </div>
+
+        <div class="photo-frame tilt-right">
+          <span class="washi-tape washi-peach"></span>
+          <img src="photos/memory2.jpg" alt="Another sweet memory" />
+          <p class="caption">how lovely and cute when we are together🤭</p>
+        </div>
+      </section>
+
+      <!-- Section 3: Sticky note for interactive reasons -->
+      <section class="sticky-note">
+        <span class="pin">📌</span>
+        <button id="love-btn" class="love-btn">
+          tekan sitok lima kali for the reason why i love you
+        </button>
+        <p id="reason-text" class="reason-text"></p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
